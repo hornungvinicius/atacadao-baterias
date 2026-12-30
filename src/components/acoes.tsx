@@ -49,7 +49,7 @@ export function SetaCartao({ mensagem, rotulo, origem }: { mensagem: string; rot
       {...FORA}
       onClick={() => registrar("whatsapp", origem)}
       aria-label={rotulo}
-      className="grid size-12 shrink-0 place-items-center rounded-full bg-ambar text-marinho transition-[background-color,transform] duration-300 ease-out after:absolute after:inset-0 after:rounded-cartao group-hover:bg-ambar-claro active:scale-[0.96]"
+      className="grid size-12 shrink-0 place-items-center rounded-full border border-white/35 bg-white/10 text-white transition-[background-color,border-color,color,transform] duration-300 ease-out after:absolute after:inset-0 after:rounded-[1.75rem] group-hover:border-ambar group-hover:bg-ambar group-hover:text-marinho active:scale-[0.96]"
     >
       <ArrowUpRight weight="bold" className="size-5 transition-transform duration-300 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
     </a>

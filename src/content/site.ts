@@ -91,31 +91,31 @@ export const passos = {
 export const veiculos = {
   titulo: ["Energia para", "o seu veículo!"],
   apoio:
-    "Escolha o seu caso. A mensagem do WhatsApp já sai escrita, e você só completa com os dados que faltam.",
+    "Escolha o seu e chame no WhatsApp. A mensagem já sai escrita.",
   itens: [
     {
       id: "carros",
       titulo: "Carros",
-      texto: "Carro com start-stop pede bateria EFB ou AGM, e temos as duas. Para os demais, a convencional.",
+      texto: "Convencional, EFB ou AGM, conforme o modelo do carro.",
       mensagem: "Oi! Preciso de bateria para o meu carro. O modelo e o ano são: ",
     },
     {
       id: "caminhoes",
       titulo: "Caminhões",
-      texto: "Muitos caminhões usam duas baterias. Informe o modelo, o ano e quantas você precisa trocar.",
+      texto: "Informe o modelo, o ano e quantas baterias vai trocar.",
       mensagem:
         "Oi! Preciso de bateria para caminhão. O modelo, o ano e a quantidade são: ",
     },
     {
       id: "motos",
       titulo: "Motos",
-      texto: "O tamanho muda de uma moto para outra. Mande o modelo e o ano, ou uma foto da bateria atual.",
+      texto: "Mande o modelo e o ano, ou uma foto da bateria atual.",
       mensagem: "Oi! Preciso de bateria para a minha moto. O modelo e o ano são: ",
     },
     {
       id: "estacionarias",
       titulo: "Estacionárias",
-      texto: "Ficam num lugar fixo e alimentam equipamentos, como em sistemas de energia solar.",
+      texto: "Para equipamentos fixos, como sistemas de energia solar.",
       mensagem: "Oi! Preciso de uma bateria estacionária. Vou usar para: ",
     },
   ],
@@ -264,8 +264,7 @@ export const contato = {
   enviar: "Chamar no WhatsApp",
   enviando: "Abrindo o WhatsApp...",
   enviado: "A mensagem está pronta no WhatsApp. Se ele não abriu, ligue para a loja.",
-  aviso:
-    "O botão abre o WhatsApp com a mensagem pronta para você enviar. O site não guarda os seus dados.",
+  aviso: "Seus dados estão seguros. O site não guarda nenhuma informação sua.",
   // Uma linha por campo: se o campo ficar vazio, remova a linha inteira.
   modeloMensagem:
     "Oi! Meu nome é {nome} e preciso de bateria.\nTipo: {veiculo}\nModelo: {modelo}\nAno: {ano}\nBairro: {bairro}\nO que aconteceu: {detalhe}",

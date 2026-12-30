@@ -24,6 +24,7 @@ export function BarraCelular() {
   return (
     <div
       inert={!visivel}
+      data-glass-skip=""
       className={cn(
         "fixed inset-x-0 bottom-0 z-30 flex px-[calc(0.5rem+clamp(1.25rem,4.6vw,5rem))] pb-[calc(0.75rem+env(safe-area-inset-bottom))] transition-[opacity,translate] duration-300 ease-out lg:hidden",
         visivel ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0",
